@@ -93,9 +93,9 @@ html, body {
 .nav-title {
     font-size: 1.125rem;
     font-weight: 600;
-    margin-right: 24px;
+    margin: 0 24px 0 0;
     color: #333333;
-    width: 220px;
+    white-space: nowrap;
 }
 
 .navbar button {
