@@ -153,16 +153,11 @@ const NavMenu: React.FC<NavMenuProps> = ({
     }
   }, [onThemeChange]);
 
-  // Generate navigation title based on current editor type
-  const getNavTitle = useCallback((): string => {
-    return `${currentEditorType.toUpperCase()} To Diagram`;
-  }, [currentEditorType]);
-
   // Render logo and title section
   const renderLogoSection = () => (
     <>
       <img src={logoSvg} alt="Logo" className={NAV_STYLES.NAV_LOGO} />
-      <span className={NAV_STYLES.NAV_TITLE}>{getNavTitle()}</span>
+      <h1 className={NAV_STYLES.NAV_TITLE}>React JSON and XML Visualizer</h1>
     </>
   );
 
